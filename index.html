@@ -1,0 +1,188 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="fr"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Saint-Valentin 💘&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root { --bg:#0f1226; --card:#171a36; --txt:#f3f4ff; --muted:#b8bbd9; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>* { box-sizing:border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin:0; min-height:100vh; display:grid; place-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(1200px 700px at 20% 20%, #2a1b5d 0%, transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>radial-gradient(900px 600px at 80% 30%, #8b1d4a 0%, transparent 55%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--txt);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow:hidden; /* évite les scrolls quand le bouton bouge */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{c</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width:min(520px, 92vw);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: color-mix(in srgb, var(--card) 92%, transparent);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 18px 60px rgba(0,0,0,.45);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1{ margin:0 0 10px; font-size: clamp(22px, 3.2vw, 30px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>p{ margin:0 0 22px; color:var(--muted); line-height:1.35; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.row{ display:flex; gap:14px; justify-content:center; align-items:center; flex-wrap:wrap; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:0; padding:12px 18px; border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight:700; font-size:16px; cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform .12s ease, box-shadow .12s ease, background .12s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>user-select:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#yes{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #ff3d7f, #ff8f5a);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:#160815;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 10px 28px rgba(255, 61, 127, .25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#yes:hover{ transform: translateY(-1px) scale(1.02); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#no{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--txt);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.14);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:absolute; /* on le déplace librement dans le viewport */</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left:50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top:calc(50% + 70px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateX(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#no:hover{ box-shadow: 0 10px 24px rgba(0,0,0,.25); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer{ margin-top: 22px; font-size:12px; color: rgba(255,255,255,.55); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hearts{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:fixed; inset:0; pointer-events:none; opacity:.35;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-image:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 10% 20%, rgba(255,255,255,.22) 0 2px, transparent 3px),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 80% 30%, rgba(255,255,255,.18) 0 2px, transparent 3px),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 40% 70%, rgba(255,255,255,.16) 0 2px, transparent 3px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-size: 220px 220px, 260px 260px, 300px 300px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>filter: blur(.2px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:fixed; inset:0; display:none; place-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(0,0,0,.55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal .box{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width:min(520px, 92vw);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(23,26,54,.95);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 18px 60px rgba(0,0,0,.55);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal .box h2{ margin:0 0 10px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal .box p{ margin:0 0 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.modal .box button{ background:#fff; color:#111; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hearts"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;main class="card" id="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;💘 Proposition de Saint-Valentin 💘&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Est-ce que tu veux être ma/mon Saint-Valentin(e) ?&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button id="yes" aria-label="Oui"&gt;Oui 😍&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- le bouton Non est positionné en absolute, en dehors de cette row --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button id="no" aria-label="Non"&gt;Non 😅&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="footer"&gt;PS : tu peux fermer l’onglet si tu es vraiment rebelle 👀&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="modal" id="modal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;YEEEEES ! 🥰&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Parfait. Prépare-toi : chocolat, resto, ou soirée cosy ?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button id="ok"&gt;OK&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const noBtn = document.getElementById("no");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const yesBtn = document.getElementById("yes");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const modal = document.getElementById("modal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const okBtn = document.getElementById("ok");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Option "hard" : empêche le clic sur Non (même si on arrive à le toucher)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>noBtn.addEventListener("click", (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.stopPropagation();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>moveNoButton();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Le bouton bouge dès qu'on s'approche ou qu'on tente de le survoler</p>
+<p class="p1"><span class="Apple-converted-space">    </span>["mouseenter", "mouseover", "pointerenter", "touchstart"].forEach(evt =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.addEventListener(evt, moveNoButton, { passive: true });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function moveNoButton() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const padding = 12; // marge mini au bord de l'écran</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const btnRect = noBtn.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const maxX = window.innerWidth - btnRect.width - padding;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const maxY = window.innerHeight - btnRect.height - padding;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// évite de le placer trop près du bouton Oui (zone "safe")</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const safe = yesBtn.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const safePad = 60;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>let x, y, tries = 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>do {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>x = padding + Math.random() * (maxX - padding);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>y = padding + Math.random() * (maxY - padding);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tries++;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} while (</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tries &lt; 30 &amp;&amp;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>x &gt; safe.left - safePad &amp;&amp;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>x &lt; safe.right + safePad &amp;&amp;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>y &gt; safe.top - safePad &amp;&amp;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>y &lt; safe.bottom + safePad</p>
+<p class="p1"><span class="Apple-converted-space">      </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.left = `${x}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.top = `${y}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.transform = "none";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>yesBtn.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>modal.style.display = "grid";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>okBtn.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>modal.style.display = "none";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Place "Non" une première fois en position sympa</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.addEventListener("load", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// centré sous la carte</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const card = document.getElementById("card").getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.left = `${card.left + card.width/2 - noBtn.offsetWidth/2}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.top<span class="Apple-converted-space">  </span>= `${card.bottom + 14}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.transform = "none";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
